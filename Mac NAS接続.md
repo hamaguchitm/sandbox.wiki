@@ -75,3 +75,5 @@ on mount(volName, userName, userPass)
 	end try
 end mount
 ```
+
+(2015.01.14 OS X 10.9.5)
