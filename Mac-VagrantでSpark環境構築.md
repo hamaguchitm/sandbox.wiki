@@ -107,7 +107,7 @@ $ sudo yum install hadoop-conf-pseudo
 
 /etc/hosts編集
 ```
-   127.0.0.1 localhost <...略...> の末尾に[hostname]を追加
+127.0.0.1 localhost <...略...> の末尾に[hostname]を追加
 ```
 
 HDFSのフォーマット
