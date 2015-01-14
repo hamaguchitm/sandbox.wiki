@@ -12,20 +12,20 @@ box作成
 Vagrantfile編集
 ホスト-ゲスト間の共有ディレクトリ設定
 ```
-   #config.vm.synced_folder <host_dir_path>, <guest_dir_path>
-   config.vm.synced_folder "../vagrant_share", "/share"
+#config.vm.synced_folder <host_dir_path>, <guest_dir_path>
+config.vm.synced_folder "../vagrant_share", "/share"
 ```
 メモリサイズ設定
 ```
-   config.vm.provider "virtualbox" do |vb|
-     vb.memory = "2048"
-   end
+config.vm.provider "virtualbox" do |vb|
+   vb.memory = "2048"
+end
 ```
 ノードとして定義
 ```
-   config.vm.define :spark_test do |node|
-     node.vm.box = "centos65"
-   end   
+config.vm.define :spark_test do |node|
+  node.vm.box = "centos65"
+end   
 ```
 
 仮想マシン起動
