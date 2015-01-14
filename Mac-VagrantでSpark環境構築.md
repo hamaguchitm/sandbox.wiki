@@ -184,7 +184,7 @@ spark-shellのメッセージレベルをINFO->WARNに変更
 ```
 $ sudo cp -p /etc/spark/conf/log4j.properties.template /etc/spark/conf/log4j.properties
 ```
-```
+
 /etc/spark/conf/log4j.properties
 ```
 #log4j.rootCategory=INFO, console
