@@ -18,30 +18,30 @@ config.vm.synced_folder "../vagrant_share", "/share"
 メモリサイズ設定
 ```
 config.vm.provider "virtualbox" do |vb|
-   vb.memory = "2048"
+    vb.memory = "2048"
 end
 ```
 ノードとして定義
 ```
 config.vm.define :spark_test do |node|
-  node.vm.box = "centos65"
+    node.vm.box = "centos65"
 end   
 ```
 
 仮想マシン起動
 ```
-   $ vagrant up spark_test
+$ vagrant up spark_test
 ```
 
 ssh-config追加
 ```
-   $ vagrant ssh-config >> ~/.ssh/config
+$ vagrant ssh-config >> ~/.ssh/config
 ```
 
- - 仮想マシンに接続
-   $ vagrant ssh
+仮想マシンに接続
+```$ vagrant ssh```
    または
-   $ ssh spark_test
+```$ ssh spark_test```
 
 
 #仮想マシン追加設定
