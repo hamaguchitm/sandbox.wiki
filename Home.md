@@ -6,9 +6,7 @@
 #!/bin/sh
 /Applications/Emacs.app/Contents/MacOS/Emacs "$@"
 ```
-2.pathの優先順位を変更
-
-/etc/pathsを書き換える
+2./etc/pathsでpathの優先順位を変更
 変更前
 ```
 /usr/bin
