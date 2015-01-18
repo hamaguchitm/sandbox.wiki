@@ -53,7 +53,7 @@
 ```
 
 ###scala-mode
-ここからダウンロードして、~/.emacs.d/elisp に配置
+ここからダウンロードして、~/.emacs.d/elisp に配置  
 <https://github.com/hvesalai/scala-mode2>
 
 ~/.emacs.d/init.el に以下の記述を追加
