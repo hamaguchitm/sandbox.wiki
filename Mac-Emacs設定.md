@@ -1,14 +1,11 @@
-###構成
-~/.emacs を削除
-~/.emacs.d/init.el を作成
-~/.emacs.d/elisp に設定ファイルを追加していく
+####構成
+~/.emacs を削除  
+~/.emacs.d/init.el を作成  
+~/.emacs.d/elisp に設定ファイルを追加していく  
 
-```ruby:qiita.rb
-puts 'The best way to log and share programmers knowledge.'
-```
-
-###基本設定
-```lisp:~/.emacs.d/init.el
+####基本設定
+~/.emacs.d/init.el
+```~/.emacs.d/init.el
 ;; load-path
 (let ((default-directory (expand-file-name "~/.emacs.d/elisp")))
   (add-to-list 'load-path default-directory)
@@ -18,7 +15,8 @@ puts 'The best way to log and share programmers knowledge.'
 (load "myconfig")
 ```
 
-``` lisp:~/.emacs.d/elisp/myconfig.el
+~/.emacs.d/elisp/myconfig.el
+```~/.emacs.d/elisp/myconfig.el
 ;; 日本語IM用の設定
 (setq default-input-method "MacOSX")
 
@@ -54,11 +52,11 @@ puts 'The best way to log and share programmers knowledge.'
 (define-key global-map [?¥] [?\\])
 ```
 
-### scala-mode
+###scala-mode
 ここからダウンロードして、~/.emacs.d/elisp に配置
 <https://github.com/hvesalai/scala-mode2>
 
 ~/.emacs.d/init.el に以下の記述を追加
-```lisp:~/.emacs.d/init.el
+```~/.emacs.d/init.el
 (require 'scala-mode2)
 ```
