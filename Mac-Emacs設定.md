@@ -3,6 +3,10 @@
 ~/.emacs.d/init.el を作成
 ~/.emacs.d/elisp に設定ファイルを追加していく
 
+```ruby:qiita.rb
+puts 'The best way to log and share programmers knowledge.'
+```
+
 ###基本設定
 ```lisp:~/.emacs.d/init.el
 ;; load-path
