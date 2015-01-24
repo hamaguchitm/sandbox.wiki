@@ -36,6 +36,9 @@
 ;;; ツールバーを消す
 (tool-bar-mode -1)
 
+;; 行番号表示
+(global-linum-mode t)
+
 ;; 画面設定
 (if window-system (progn 
 (add-to-list 'default-frame-alist '(foreground-color . "gray"))  ;; 文字色
@@ -50,6 +53,10 @@
 
 ;; '¥' を入力したら '\' となるように
 (define-key global-map [?¥] [?\\])
+
+;; バックアップ、オートセーブ
+(setq make-backup-files nil)
+(setq auto-save-default nil)
 ```
 
 ###scala-mode
